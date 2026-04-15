@@ -1,0 +1,14 @@
+[
+  {
+    "peso": 80,
+    "altura": 1.95,
+    "imc": "21.04",
+    "classificacao": "Peso normal"
+  },
+  {
+    "peso": 70,
+    "altura": 1.75,
+    "imc": "22.86",
+    "classificacao": "Peso normal"
+  }
+]
